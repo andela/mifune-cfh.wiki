@@ -40,6 +40,8 @@ Message Footer
 Finished, fixed or delivered stories should be listed on a separate line in the footer prefixed with "Finishes", "Fixes" , or "Delivers" keyword like this:
 
 [(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]
+https://www.pivotaltracker.com/help/articles/githubs_service_hook_for_tracker/
+
 Message Example
 
 feat(kafka): implement exactly once delivery
