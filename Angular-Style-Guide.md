@@ -52,8 +52,13 @@
 # $routeProvider Configuration
 ```js
 when('/signup', {
-            templateUrl: '/views/signup.html',
-            controller: 'SignUpController',
-            controllerAs: 'signupCtrl'
-          })
+  templateUrl: '/views/signup.html',
+  controller: 'SignUpController',
+  controllerAs: 'signupCtrl'
+})
+```
+# singup.html template
+```js
+ng-model="signupCtrl.name"
+ng-click="signupCtrl.signUp()"
 ```
