@@ -49,3 +49,11 @@
 }());
 
 ```
+# $routeProvider Configuration
+```js
+when('/signup', {
+            templateUrl: '/views/signup.html',
+            controller: 'SignUpController',
+            controllerAs: 'signupCtrl'
+          })
+```
