@@ -18,9 +18,7 @@
    */
   function userService($http) {
     return {
-      signUp(data) {
-        return $http.post('url', data);
-      }
+      signUp: data => $http.post('url', data)
     };
   }
 }());
