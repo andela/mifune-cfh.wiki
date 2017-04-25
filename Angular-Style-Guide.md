@@ -37,7 +37,7 @@
   SignUpController.inject = ['$cookies', '$location', 'AvatarService', 'userService'];
 
   /**
-   * SignUp Contoller for signup form
+   * SignUp Controller for signup form
    * @param {object} $cookies
    * @param {object} $location
    * @param {object} AvatarService
